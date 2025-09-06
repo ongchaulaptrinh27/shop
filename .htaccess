@@ -1,0 +1,101 @@
+# Block Quoc Te
+#<IfModule mod_geoip.c>
+#GeoIPEnable On
+#SetEnvIf GEOIP_COUNTRY_CODE VN AllowCountry
+#deny from all
+#allow from env=AllowCountry
+#</IfModule>
+
+
+
+
+RewriteEngine On
+
+<Files .env>
+    Order allow,deny
+    Deny from all
+</Files>
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+</IfModule>
+
+RewriteRule ^([a-zA-Z0-9_-]+)\.zip$ data/code/$1.zip [L]
+#Xử lý Route CTV
+RewriteRule ^ctv/orders-vps-edit/([A-Za-z0-9-]+) index.php?module=ctv&action=orders-vps-edit&id=$1 [L]
+RewriteRule ^ctv/vps-edit/([A-Za-z0-9-]+) index.php?module=ctv&action=vps-edit&id=$1 [L]
+RewriteRule ^ctv/edit-code/([A-Za-z0-9-]+) index.php?module=ctv&action=edit-code&id=$1 [L]
+RewriteRule ^ctv/([A-Za-z0-9-]+) index.php?module=ctv&action=$1 [L]
+RewriteRule ^ctv index.php?module=ctv&action= [L]
+#Xử lý Route ADMIN
+RewriteRule ^admin/source-edit/([A-Za-z0-9-]+) index.php?module=admin&action=source-edit&id=$1 [L]
+RewriteRule ^admin/web-edit/([A-Za-z0-9-]+) index.php?module=admin&action=web-edit&id=$1 [L]
+RewriteRule ^admin/question-edit/([A-Za-z0-9-]+) index.php?module=admin&action=question-edit&id=$1 [L]
+RewriteRule ^admin/orders-vps-edit/([A-Za-z0-9-]+) index.php?module=admin&action=orders-vps-edit&id=$1 [L]
+RewriteRule ^admin/vps-edit/([A-Za-z0-9-]+) index.php?module=admin&action=edit-vps&id=$1 [L]
+RewriteRule ^admin/edit-category/([A-Za-z0-9-]+) index.php?module=admin&action=edit-category&id=$1 [L]
+RewriteRule ^admin/edit-category-hosting/([A-Za-z0-9-]+) index.php?module=admin&action=edit-category-hosting&id=$1 [L]
+RewriteRule ^admin/edit-category-code/([A-Za-z0-9-]+) index.php?module=admin&action=edit-category-code&id=$1 [L]
+RewriteRule ^admin/edit-hosting/([A-Za-z0-9-]+) index.php?module=admin&action=edit-hosting&id=$1 [L]
+RewriteRule ^admin/edit-code/([A-Za-z0-9-]+) index.php?module=admin&action=edit-code&id=$1 [L]
+RewriteRule ^admin/edit-cron/([A-Za-z0-9-]+) index.php?module=admin&action=edit-cron&id=$1 [L]
+RewriteRule ^admin/edit-oders-web/([A-Za-z0-9-]+) index.php?module=admin&action=edit-oders-web&id=$1 [L]
+RewriteRule ^admin/edit-order-hosting/([A-Za-z0-9-]+) index.php?module=admin&action=edit-order-hosting&id=$1 [L]
+RewriteRule ^admin/edit-orders-cron/([A-Za-z0-9-]+) index.php?module=admin&action=edit-orders-cron&id=$1 [L]
+RewriteRule ^admin/edit-system/([A-Za-z0-9-]+) index.php?module=admin&action=edit-system&id=$1 [L]
+RewriteRule ^admin/user-edit/([A-Za-z0-9-]+) index.php?module=admin&action=user-edit&id=$1 [L]
+RewriteRule ^admin/download-edit/([A-Za-z0-9-]+) index.php?module=admin&action=download-edit&id=$1 [L]
+RewriteRule ^admin/([A-Za-z0-9-]+) index.php?module=admin&action=$1 [L]
+RewriteRule ^admin index.php?module=admin&action= [L]
+#Xử lý Route CLIENT
+RewriteRule ^client/home/([A-Za-z0-9-]+) index.php?module=client&action=home&shop=$1 [L]
+RewriteRule ^client/blog/([A-Za-z0-9-]+) index.php?module=client&action=blog&id=$1 [L]
+RewriteRule ^client/giftbox/([A-Za-z0-9-]+) index.php?module=client&action=giftbox&id=$1 [L]
+RewriteRule ^client/verify/([A-Za-z0-9-]+) index.php?module=client&action=verify&token=$1 [L]
+RewriteRule ^client/notification/view/([A-Za-z0-9-]+) index.php?module=client&action=notification-view&id=$1 [L]
+RewriteRule ^client/profile-ctv/([A-Za-z0-9-]+) index.php?module=client&action=profile-ctv&username=$1 [L]
+RewriteRule ^client/order/([A-Za-z0-9-]+) index.php?module=client&action=order&trans_id=$1 [L]
+RewriteRule ^client/payment/([A-Za-z0-9-]+) index.php?module=client&action=payment&invoice=$1 [L]
+RewriteRule ^client/viewsource/([A-Za-z0-9-]+) index.php?module=client&action=viewsource&id=$1 [L]
+RewriteRule ^client/history-vps/view/([A-Za-z0-9-]+) index.php?module=client&action=view-vps&id=$1 [L]
+RewriteRule ^client/thanh-toan/([A-Za-z0-9-]+) index.php?module=client&action=thanh-toan&id=$1 [L]
+RewriteRule ^client/viewnoti/([A-Za-z0-9-]+) index.php?module=client&action=viewnoti&slug=$1 [L]
+
+RewriteRule ^client/history-web/view/([A-Za-z0-9-]+) index.php?module=client&action=web&id=$1 [L]
+RewriteRule ^client/view-code/([A-Za-z0-9-]+) index.php?module=client&action=view-code&id=$1 [L]
+RewriteRule ^client/view-web/([A-Za-z0-9-]+) index.php?module=client&action=view-web&id=$1 [L]
+
+
+RewriteRule ^client/recharge/card$ index.php?module=client&action=card [L]
+RewriteRule ^client/recharge/bank$ index.php?module=client&action=bank [L]
+RewriteRule ^category/([A-Za-z0-9-]+) index.php?module=client&action=category&cname=$1 [L]
+RewriteRule ^client/blogs-detail/([A-Za-z0-9-]+) index.php?module=client&action=blogs-detail&id=$1 [L]
+RewriteRule ^client/confproduct/([A-Za-z0-9-]+) index.php?module=client&action=confproduct&id=$1 [L]
+RewriteRule ^client/product/([A-Za-z0-9-]+) index.php?module=client&action=product&slug=$1 [L]
+RewriteRule ^hosting/([A-Za-z0-9-]+) index.php?module=client&action=hosting&slug=$1 [L]
+RewriteRule ^source/([A-Za-z0-9-]+) index.php?module=client&action=source&slug=$1 [L]
+RewriteRule ^order/hosting/([A-Za-z0-9-]+) index.php?module=client&action=order-hosting&id=$1 [L]
+RewriteRule ^client/cpanel/([A-Za-z0-9-]+) index.php?module=client&action=cpanel-hosting&id=$1 [L]
+RewriteRule ^client/([A-Za-z0-9-]+) index.php?module=client&action=$1 [L]
+RewriteRule ^client index.php?module=client&action= [L]
+RewriteRule ^apigetsodu/(.*)$ ajaxs/client/historymomo.php?balancetoken=$1 [L]
+#//
+
+RewriteRule ^savechat /ajaxs/client/savechat.php$1 [L]
+RewriteRule ^chatload /ajaxs/client/chatload.php$1 [L]
+#Xử lý nạp tiền
+RewriteRule ^recharge/([A-Za-z0-9-]+) index.php?module=client&action=$1 [L]
+#Xử lý Route COMMON
+RewriteRule ^common/([A-Za-z0-9-]+) index.php?module=common&action=$1 [L]
+#cron
+RewriteRule ^cron/dichvuvn/momo /dvcronjob/momo.php [L]
+RewriteRule ^cron/dichvu1s/mbbank /dvcronjob/bank.php [L]
+RewriteRule ^cron/dichvuvn/tpbank /dvcronjob/tpbank.php [L]
+RewriteRule ^cron/dichvuvn/zalopay /dvcronjob/zalopay.php [L] 
+RewriteRule ^cron/xoahost /api/xoahost.php [L] 
+RewriteRule ^cron/thongbaogiahan /api/thongbaogiahan.php [L] 
+RewriteRule ^cron/giahan /api/giahan.php [L]
+RewriteRule ^cron/bandhost /api/bandhost.php [L]
+
+ErrorDocument 404 /404.php

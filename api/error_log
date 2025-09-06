@@ -1,0 +1,1229 @@
+[04-Sep-2023 13:42:15 Asia/Ho_Chi_Minh] PHP Warning:  Invalid argument supplied for foreach() in /home/seeding1/vps.dichvuvn.net/api/amount.php on line 18
+[04-Oct-2023 19:29:11 Asia/Ho_Chi_Minh] PHP Warning:  Invalid argument supplied for foreach() in /home/seeding1/fake.dichvuvn.net/api/amount.php on line 18
+[15-Oct-2023 02:21:40 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:25:15 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: NNL in /home/seeding1/public_html/api/thongbaogiahan.php on line 11
+[15-Oct-2023 02:25:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function get_list() on null in /home/seeding1/public_html/api/thongbaogiahan.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/thongbaogiahan.php on line 11
+[15-Oct-2023 02:25:55 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:26:01 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: NNL in /home/seeding1/public_html/api/thongbaogiahan.php on line 11
+[15-Oct-2023 02:26:01 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to a member function get_list() on null in /home/seeding1/public_html/api/thongbaogiahan.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/thongbaogiahan.php on line 11
+[15-Oct-2023 02:34:26 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Locdz_Email(), 4 passed in /home/seeding1/public_html/api/thongbaogiahan.php on line 37 and exactly 5 expected in /home/seeding1/public_html/core/helpers.php:246
+Stack trace:
+#0 /home/seeding1/public_html/api/thongbaogiahan.php(37): Locdz_Email('duonghoangtu32@...', 'D\xE1\xBB\x8Bch v\xE1\xBB\xA5 hos...', '<p>K\xC3\xADnh ch\xC3\xA0o ...', 'MIME-Version: 1...')
+#1 {main}
+  thrown in /home/seeding1/public_html/core/helpers.php on line 246
+[15-Oct-2023 02:42:42 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:45:42 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:45:44 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: getUser in /home/seeding1/public_html/api/bandhost.php on line 20
+[15-Oct-2023 02:45:44 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/bandhost.php on line 20
+[15-Oct-2023 02:47:54 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:47:55 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: getUser in /home/seeding1/public_html/api/bandhost.php on line 20
+[15-Oct-2023 02:47:55 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/bandhost.php on line 20
+[15-Oct-2023 02:48:55 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:48:57 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: getUser in /home/seeding1/public_html/api/bandhost.php on line 20
+[15-Oct-2023 02:48:57 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/bandhost.php on line 20
+[15-Oct-2023 02:50:19 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:52:53 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:52:55 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: getUser in /home/seeding1/public_html/api/bandhost.php on line 24
+[15-Oct-2023 02:52:55 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/bandhost.php on line 24
+[15-Oct-2023 02:53:53 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:56:15 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:57:12 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:58:08 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:58:46 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 02:58:48 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:00:50 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:07:28 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:12:20 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:22:10 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:22:32 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:25:33 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:25:37 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:25:42 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:25:47 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:32:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:32:37 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:32:37 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:32:37 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:32:54 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:32:54 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:33:00 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: expiryTimestamp in /home/seeding1/public_html/core/helpers.php on line 683
+[15-Oct-2023 03:33:47 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:33:48 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:33:48 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:33:49 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:33:49 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:33:50 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:11 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:12 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:12 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:12 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:13 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:13 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:13 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:14 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:14 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:15 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:34:15 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:37:39 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:38:47 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:40:02 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:40:53 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:41:37 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:42:12 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:42:13 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:43:41 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:44:34 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:44:38 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:44:38 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:44:39 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:44:39 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:45:22 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:45:32 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:45:33 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 03:45:34 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 21:55:03 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 21:55:06 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 21:55:07 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[15-Oct-2023 21:55:37 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[16-Oct-2023 12:53:43 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[17-Oct-2023 11:19:28 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[17-Oct-2023 17:28:08 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[17-Oct-2023 17:28:09 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[18-Oct-2023 18:36:53 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[18-Oct-2023 18:59:29 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[18-Oct-2023 19:00:59 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[19-Oct-2023 07:25:57 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[22-Oct-2023 13:42:12 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[22-Oct-2023 13:44:40 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[22-Oct-2023 13:44:41 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[22-Oct-2023 13:44:41 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[22-Oct-2023 13:44:42 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[22-Oct-2023 16:55:26 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:24 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:26 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:34 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:35 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:37 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:37 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:37 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:37 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:48:38 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 17:59:27 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: time in /home/seeding1/public_html/core/DB.php on line 7
+[23-Oct-2023 18:38:53 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/seeding1/public_html/api/giahan.php on line 58
+[23-Oct-2023 18:38:54 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/seeding1/public_html/api/giahan.php on line 58
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Hosting is expired
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Less than 12 hours left before expiration
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Sufficient funds for renewal
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 18:39:39 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Hosting is expired
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Less than 12 hours left before expiration
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Sufficient funds for renewal
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 18:39:40 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Hosting is expired
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Less than 12 hours left before expiration
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Sufficient funds for renewal
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 18:56:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Hosting is expired
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Less than 12 hours left before expiration
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Sufficient funds for renewal
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 18:56:41 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Hosting is expired
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Less than 12 hours left before expiration
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Sufficient funds for renewal
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 18:56:42 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Hosting is expired
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Less than 12 hours left before expiration
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Sufficient funds for renewal
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:00:48 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Hosting is expired
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Less than 12 hours left before expiration
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Sufficient funds for renewal
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:00:51 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Hosting is expired
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Less than 12 hours left before expiration
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Sufficient funds for renewal
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:00:52 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Hosting is expired
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Less than 12 hours left before expiration
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Sufficient funds for renewal
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:00:53 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Hosting renewed successfully for ID 64
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:03:26 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:03:27 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:03:28 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:03:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:03:36 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:04:30 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:04:35 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 32
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 33
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 36
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 41
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 42
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 46
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 48
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 49
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 50
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 51
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 52
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 53
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 56
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 57
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 58
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 62
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 63
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 64
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Hosting renewed successfully for ID 64
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 65
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 67
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 68
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 69
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 70
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 71
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 72
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 75
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 76
+[23-Oct-2023 19:04:37 Asia/Ho_Chi_Minh] Debug: Processing hosting entry for ID 77
+[23-Oct-2023 19:32:24 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: user in /home/seeding1/public_html/api/giahan.php on line 61
+[23-Oct-2023 19:32:24 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 61
+[23-Oct-2023 19:41:30 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected end of file in /home/seeding1/public_html/api/giahan.php on line 65
+[23-Oct-2023 20:25:37 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected '}', expecting end of file in /home/seeding1/public_html/api/giahan.php on line 76
+[23-Oct-2023 20:25:38 Asia/Ho_Chi_Minh] PHP Parse error:  syntax error, unexpected '}', expecting end of file in /home/seeding1/public_html/api/giahan.php on line 76
+[23-Oct-2023 21:23:23 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 21:23:23 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 21:23:23 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: ip in /home/seeding1/public_html/api/giahan.php on line 59
+[23-Oct-2023 21:23:23 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: tk in /home/seeding1/public_html/api/giahan.php on line 60
+[23-Oct-2023 21:23:23 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: mk in /home/seeding1/public_html/api/giahan.php on line 61
+[23-Oct-2023 21:23:23 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 62
+[23-Oct-2023 21:23:23 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 62
+[23-Oct-2023 21:26:58 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 21:26:58 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 21:26:58 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: getUser in /home/seeding1/public_html/api/giahan.php on line 54
+[23-Oct-2023 21:26:58 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 54
+[23-Oct-2023 21:29:07 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 21:29:07 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 21:29:07 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: ip in /home/seeding1/public_html/api/giahan.php on line 59
+[23-Oct-2023 21:29:07 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: tk in /home/seeding1/public_html/api/giahan.php on line 60
+[23-Oct-2023 21:29:07 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: mk in /home/seeding1/public_html/api/giahan.php on line 61
+[23-Oct-2023 21:29:07 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 62
+[23-Oct-2023 21:29:07 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 62
+[23-Oct-2023 22:08:20 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:20 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:23 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:23 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:24 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:24 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:24 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:24 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:25 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:25 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:25 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:26 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:08:26 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:09:19 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:09:19 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:09:25 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:09:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:19 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:19 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:20 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:20 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:21 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:21 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:21 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:21 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:21 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:21 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:21 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:21 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:21 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:21 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:22 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:22 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:22 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:22 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:22 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:22 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:22 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:22 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:25 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:10:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:02 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:05 Asia/Ho_Chi_Minh] PHP Warning:  mail(): Could not execute mail delivery program '/usr/sbin/sendmail -t -i' in /home/seeding1/public_html/api/thongbaogiahan.php on line 38
+[23-Oct-2023 22:28:15 Asia/Ho_Chi_Minh] PHP Notice:  Undefined index: login in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:28:15 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:15 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:15 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:16 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:16 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:16 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:16 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:16 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:16 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:16 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:17 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:17 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:17 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:17 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:17 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:17 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:17 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:18 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:18 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:18 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:18 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:18 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:28:18 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: email in /home/seeding1/public_html/api/thongbaogiahan.php on line 28
+[23-Oct-2023 22:29:23 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Locdz_Email(), 4 passed in /home/seeding1/public_html/api/thongbaogiahan.php on line 38 and exactly 5 expected in /home/seeding1/public_html/core/helpers.php:246
+Stack trace:
+#0 /home/seeding1/public_html/api/thongbaogiahan.php(38): Locdz_Email('congphu179@gmai...', 'D\xE1\xBB\x8Bch v\xE1\xBB\xA5 hos...', '<p>K\xC3\xADnh ch\xC3\xA0o ...', 'DICHVUVN.NET')
+#1 {main}
+  thrown in /home/seeding1/public_html/core/helpers.php on line 246
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:32:34 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:33:29 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:25 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:45 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/thongbaogiahan.php on line 9
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:35:46 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type bool in /home/seeding1/public_html/api/thongbaogiahan.php on line 30
+[23-Oct-2023 22:48:51 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:48:51 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:48:58 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:48:58 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:49:08 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[23-Oct-2023 22:49:08 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[24-Oct-2023 00:03:36 Asia/Ho_Chi_Minh] PHP Notice:  Undefined variable: row in /home/seeding1/public_html/api/giahan.php on line 8
+[24-Oct-2023 00:03:36 Asia/Ho_Chi_Minh] PHP Notice:  Trying to access array offset on value of type null in /home/seeding1/public_html/api/giahan.php on line 8
+[24-Oct-2023 00:39:29 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:39:30 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:39:41 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:44 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:45 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:45 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:45 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:46 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:47 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:40:48 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:41:09 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined function getLockTime() in /home/seeding1/public_html/api/bandhost.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 11
+[24-Oct-2023 00:54:15 Asia/Ho_Chi_Minh] PHP Fatal error:  Uncaught Error: Call to undefined method DB::get_value() in /home/seeding1/public_html/api/bandhost.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/seeding1/public_html/api/bandhost.php on line 44
+[27-Oct-2023 21:34:26 Asia/Ho_Chi_Minh] PHP Warning:  require_once(../../core/DB.php): failed to open stream: No such file or directory in /home/seeding1/public_html/api/test.php on line 3
+[27-Oct-2023 21:34:26 Asia/Ho_Chi_Minh] PHP Fatal error:  require_once(): Failed opening required '../../core/DB.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/seeding1/public_html/api/test.php on line 3
+[27-Oct-2023 21:34:27 Asia/Ho_Chi_Minh] PHP Warning:  require_once(../../core/DB.php): failed to open stream: No such file or directory in /home/seeding1/public_html/api/test.php on line 3
+[27-Oct-2023 21:34:27 Asia/Ho_Chi_Minh] PHP Fatal error:  require_once(): Failed opening required '../../core/DB.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/seeding1/public_html/api/test.php on line 3
+[15-Jan-2024 12:44:35 Asia/Ho_Chi_Minh] PHP Warning:  require_once(../../core/DB.php): failed to open stream: No such file or directory in /home/seeding1/public_html/api/apicode.php on line 6
+[15-Jan-2024 12:44:35 Asia/Ho_Chi_Minh] PHP Fatal error:  require_once(): Failed opening required '../../core/DB.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/seeding1/public_html/api/apicode.php on line 6
+[15-Jan-2024 12:44:37 Asia/Ho_Chi_Minh] PHP Warning:  require_once(../../core/DB.php): failed to open stream: No such file or directory in /home/seeding1/public_html/api/apicode.php on line 6
+[15-Jan-2024 12:44:37 Asia/Ho_Chi_Minh] PHP Fatal error:  require_once(): Failed opening required '../../core/DB.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/seeding1/public_html/api/apicode.php on line 6
+[02-Feb-2024 20:35:59 Asia/Ho_Chi_Minh] PHP Warning:  Invalid argument supplied for foreach() in /home/dichvus6/public_html/api/amount.php on line 18
+[02-Feb-2024 20:36:35 Asia/Ho_Chi_Minh] PHP Warning:  Invalid argument supplied for foreach() in /home/dichvus6/public_html/api/amount.php on line 18
+[02-Feb-2024 20:36:37 Asia/Ho_Chi_Minh] PHP Warning:  Invalid argument supplied for foreach() in /home/dichvus6/public_html/api/amount.php on line 18
+[02-Feb-2024 20:38:34 Asia/Ho_Chi_Minh] PHP Warning:  Invalid argument supplied for foreach() in /home/dichvus6/public_html/api/amount.php on line 18
+[02-Feb-2024 20:38:36 Asia/Ho_Chi_Minh] PHP Warning:  Invalid argument supplied for foreach() in /home/dichvus6/public_html/api/amount.php on line 18
+[09-Mar-2024 11:04:45 Asia/Ho_Chi_Minh] PHP Warning:  Invalid argument supplied for foreach() in /home/dichvus6/public_html/api/amount.php on line 18
